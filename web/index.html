@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FreeMobileCam</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 1rem; background: #111; color: #eee; }
+      video { width: 100%; max-width: 960px; background: #000; }
+      button { font-size: 1rem; padding: 0.5rem 1rem; }
+    </style>
+  </head>
+  <body>
+    <h1>FreeMobileCam</h1>
+    <video id="preview" autoplay playsinline muted preview.srcObject = stream;></video>
+    <p>
+      <button id="start" type="button">Start</button>
+      <button id="stop" type="button" disabled>Stop</button>
+    </p>
+    <p id="status">Idle</p>
+    <script type="module" src="/src/sender.ts"></script>
+  </body>
+</html>

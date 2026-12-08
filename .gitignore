@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+
+# Local certificates and private keys: never commit these
+certs/
+*.pem
+*.key
+
+# Local settings
+.env
+.env.*
+CLAUDE.local.md

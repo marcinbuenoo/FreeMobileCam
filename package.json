@@ -1,0 +1,16 @@
+{
+  "name": "freemobilecam",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Use your phone as a webcam in OBS Studio over WebRTC.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc",
+    "build": "tsc && vite build"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}
